@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
+import DWVFooter from "./DWVFooter";
 
 // Dynamic import to avoid SSR issues with Leaflet
 const MapSelector = dynamic(() => import("./MapSelector"), { ssr: false });
@@ -146,9 +147,7 @@ export default function Home() {
           </div>
         </div>
 
-        <footer className="mt-8 text-center text-gray-600 text-xs">
-          Field Boundaries Detector — Dog Walk Ventures | Satellite imagery: ESA Sentinel-2 (CC BY-SA 3.0 IGO)
-        </footer>
+        <DWVFooter toolName="Field Boundaries Detector" />
       </div>
     </main>
   );
